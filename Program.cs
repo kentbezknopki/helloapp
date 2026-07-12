@@ -5,6 +5,8 @@ class Program
     static void Main()
     {
         SayHello();
+        GreetWhite();
+        GreetBlack();
     }
 
     static void SayHello()
